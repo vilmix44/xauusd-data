@@ -1,205 +1,189 @@
 {
-  "updated_at": "2026-11-29T01:53:25.296680+00:00",
+  "updated_at": "2026-11-29T09:55:41.299764+00:00",
   "events": [
     {
-      "title": "Flash Manufacturing PMI",
+      "title": "Chicago PMI",
       "country": "USD",
-      "date": "2026-11-23T09:45:00-05:00",
-      "impact": "Medium",
+      "date": "2026-11-30T09:45:00-05:00",
+      "impact": "Low",
+      "forecast": "54.2",
+      "previous": "55.3"
+    },
+    {
+      "title": "Final Manufacturing PMI",
+      "country": "USD",
+      "date": "2026-12-01T09:45:00-05:00",
+      "impact": "Low",
       "forecast": "54.5",
-      "previous": "56.0"
+      "previous": "54.5"
     },
     {
-      "title": "Flash Services PMI",
+      "title": "ISM Manufacturing PMI",
       "country": "USD",
-      "date": "2026-11-23T09:45:00-05:00",
+      "date": "2026-12-01T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "55.6",
-      "previous": "57.9"
+      "forecast": "55.2",
+      "previous": "55.5"
     },
     {
-      "title": "FOMC Member Williams Speaks",
+      "title": "JOLTS Job Openings",
       "country": "USD",
-      "date": "2026-11-23T16:00:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "ADP Weekly Employment Change",
-      "country": "USD",
-      "date": "2026-11-24T08:15:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "23.8K"
-    },
-    {
-      "title": "HPI m/m",
-      "country": "USD",
-      "date": "2026-11-24T09:00:00-05:00",
-      "impact": "Low",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "title": "S&P/CS Composite-20 HPI y/y",
-      "country": "USD",
-      "date": "2026-11-24T09:00:00-05:00",
-      "impact": "Low",
-      "forecast": "2.7%",
-      "previous": "2.7%"
-    },
-    {
-      "title": "CB Consumer Confidence",
-      "country": "USD",
-      "date": "2026-11-24T10:00:00-05:00",
+      "date": "2026-12-01T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "92.4",
-      "previous": "91.7"
+      "forecast": "7.49M",
+      "previous": "7.52M"
     },
     {
-      "title": "Richmond Manufacturing Index",
+      "title": "Construction Spending m/m",
       "country": "USD",
-      "date": "2026-11-24T10:00:00-05:00",
+      "date": "2026-12-01T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "-2",
-      "previous": "-2"
-    },
-    {
-      "title": "API Weekly Statistical Bulletin",
-      "country": "USD",
-      "date": "2026-11-24T16:30:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
+      "forecast": "0.8%",
+      "previous": "-1.9%"
     },
     {
       "title": "FOMC Member Bowman Speaks",
       "country": "USD",
-      "date": "2026-11-25T07:25:00-05:00",
+      "date": "2026-12-01T10:00:00-05:00",
       "impact": "Low",
       "forecast": "",
       "previous": ""
     },
     {
-      "title": "Core PCE Price Index m/m",
+      "title": "ISM Manufacturing Prices",
       "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "High",
-      "forecast": "0.3%",
-      "previous": "0.3%"
-    },
-    {
-      "title": "Prelim GDP q/q",
-      "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "High",
-      "forecast": "3.5%",
-      "previous": "3.4%"
-    },
-    {
-      "title": "Prelim GDP Price Index q/q",
-      "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "2.3%",
-      "previous": "2.3%"
-    },
-    {
-      "title": "Core Durable Goods Orders m/m",
-      "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "date": "2026-12-01T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "0.5%",
-      "previous": "0.5%"
+      "forecast": "71.1",
+      "previous": "75.2"
     },
     {
-      "title": "Durable Goods Orders m/m",
+      "title": "RCM/TIPP Economic Optimism",
       "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "date": "2026-12-01T10:10:00-05:00",
       "impact": "Low",
-      "forecast": "0.7%",
-      "previous": "1.8%"
+      "forecast": "49.3",
+      "previous": "48.5"
     },
     {
-      "title": "Personal Income m/m",
+      "title": "Omdia Total Vehicle Sales",
       "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "date": "2026-12-01T10:15:00-05:00",
       "impact": "Low",
-      "forecast": "0.4%",
-      "previous": "0.2%"
+      "forecast": "15.7M",
+      "previous": "15.5M"
     },
     {
-      "title": "Personal Spending m/m",
+      "title": "API Weekly Statistical Bulletin",
       "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "date": "2026-12-01T16:30:00-05:00",
       "impact": "Low",
-      "forecast": "0.4%",
-      "previous": "0.5%"
+      "forecast": "",
+      "previous": ""
     },
     {
-      "title": "Unemployment Claims",
+      "title": "ADP Non-Farm Employment Change",
       "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "date": "2026-12-02T08:15:00-05:00",
       "impact": "Low",
-      "forecast": "201K",
-      "previous": "203K"
-    },
-    {
-      "title": "New Home Sales",
-      "country": "USD",
-      "date": "2026-11-25T10:00:00-05:00",
-      "impact": "Low",
-      "forecast": "650K",
-      "previous": "676K"
+      "forecast": "80K",
+      "previous": "86K"
     },
     {
       "title": "Crude Oil Inventories",
       "country": "USD",
-      "date": "2026-11-25T10:30:00-05:00",
+      "date": "2026-12-02T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "2.0M",
-      "previous": "3.4M"
+      "forecast": "",
+      "previous": "1.1M"
+    },
+    {
+      "title": "Challenger Job Cuts y/y",
+      "country": "USD",
+      "date": "2026-12-03T05:30:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-71.3%"
+    },
+    {
+      "title": "Unemployment Claims",
+      "country": "USD",
+      "date": "2026-12-03T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "188K",
+      "previous": "189K"
+    },
+    {
+      "title": "Final Services PMI",
+      "country": "USD",
+      "date": "2026-12-03T09:45:00-05:00",
+      "impact": "Low",
+      "forecast": "54.7",
+      "previous": "54.7"
+    },
+    {
+      "title": "ISM Services PMI",
+      "country": "USD",
+      "date": "2026-12-03T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "54.6",
+      "previous": "54.5"
+    },
+    {
+      "title": "Factory Orders m/m",
+      "country": "USD",
+      "date": "2026-12-03T10:00:00-05:00",
+      "impact": "Low",
+      "forecast": "0.4%",
+      "previous": "1.8%"
     },
     {
       "title": "Natural Gas Storage",
       "country": "USD",
-      "date": "2026-11-25T12:00:00-05:00",
-      "impact": "Low",
-      "forecast": "-19B",
-      "previous": "20B"
-    },
-    {
-      "title": "Beige Book",
-      "country": "USD",
-      "date": "2026-11-25T14:00:00-05:00",
+      "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": ""
+      "previous": "-24B"
     },
     {
-      "title": "Bank Holiday",
+      "title": "Average Hourly Earnings m/m",
       "country": "USD",
-      "date": "2026-11-26T08:00:00-05:00",
-      "impact": "Holiday",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "title": "Non-Farm Employment Change",
+      "country": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "92K",
+      "previous": "165K"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "title": "Prelim UoM Consumer Sentiment",
+      "country": "USD",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "53.1",
+      "previous": "51.0"
+    },
+    {
+      "title": "Prelim UoM Inflation Expectations",
+      "country": "USD",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
       "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "Goods Trade Balance",
-      "country": "USD",
-      "date": "2026-11-27T08:30:00-05:00",
-      "impact": "Low",
-      "forecast": "-135.9B",
-      "previous": "-134.9B"
-    },
-    {
-      "title": "Prelim Wholesale Inventories m/m",
-      "country": "USD",
-      "date": "2026-11-27T08:30:00-05:00",
-      "impact": "Low",
-      "forecast": "0.5%",
-      "previous": "0.6%"
+      "previous": "4.3%"
     }
   ]
 }
