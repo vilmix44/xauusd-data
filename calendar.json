@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:55:36.690817+00:00",
+  "updated_at": "2026-12-03T15:40:28.263433+00:00",
   "events": [
     {
       "title": "Chicago PMI",
@@ -142,7 +142,7 @@
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B"
     },
     {
