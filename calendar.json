@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:08:00.058249+00:00",
+  "updated_at": "2026-12-15T12:55:42.278521+00:00",
   "events": [
     {
       "title": "FOMC Member Musalem Speaks",
@@ -38,7 +38,7 @@
       "country": "USD",
       "date": "2026-12-15T08:30:00-05:00",
       "impact": "High",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -46,7 +46,7 @@
       "country": "USD",
       "date": "2026-12-15T08:30:00-05:00",
       "impact": "Low",
-      "forecast": "10.3",
+      "forecast": "10.4",
       "previous": "7.8"
     },
     {
@@ -70,7 +70,7 @@
       "country": "USD",
       "date": "2026-12-15T16:00:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "164.2B",
       "previous": "155.3B"
     },
     {
@@ -110,7 +110,7 @@
       "country": "USD",
       "date": "2026-12-16T09:15:00-05:00",
       "impact": "Low",
-      "forecast": "76.8%",
+      "forecast": "76.7%",
       "previous": "76.4%"
     },
     {
@@ -142,7 +142,7 @@
       "country": "USD",
       "date": "2026-12-16T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "0.6%",
+      "forecast": "0.7%",
       "previous": "0.5%"
     },
     {
@@ -150,7 +150,7 @@
       "country": "USD",
       "date": "2026-12-16T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "25",
+      "forecast": "26",
       "previous": "25"
     },
     {
@@ -166,7 +166,7 @@
       "country": "USD",
       "date": "2026-12-17T08:30:00-05:00",
       "impact": "Medium",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3"
     },
     {
@@ -206,7 +206,7 @@
       "country": "USD",
       "date": "2026-12-17T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "1.0%",
+      "forecast": "-0.1%",
       "previous": "-4.7%"
     },
     {
@@ -222,7 +222,7 @@
       "country": "USD",
       "date": "2026-12-18T08:30:00-05:00",
       "impact": "Low",
-      "forecast": "-324B",
+      "forecast": "-327B",
       "previous": "-246B"
     },
     {
