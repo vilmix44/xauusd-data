@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-15T12:55:42.278248+00:00",
+  "updated_at": "2026-12-16T06:22:31.342818+00:00",
   "news": [
+    {
+      "source": "Investing.com - Commodities",
+      "title": "US Dollar Breaks Out as Copper Hits Its Downside Target",
+      "link": "https://www.investing.com/analysis/us-dollar-breaks-out-as-copper-hits-its-downside-target-200693630"
+    },
+    {
+      "source": "Investing.com - Commodities",
+      "title": "Gold Faces Selling Pressure as AI-Driven Inflation Fears Outweigh Energy Risks",
+      "link": "https://www.investing.com/analysis/gold-faces-selling-pressure-as-aidriven-inflation-fears-outweigh-energy-risks-200693625"
+    },
     {
       "source": "Investing.com - Commodities",
       "title": "Gold Rebounds Towards $3,700, but Can Gains Last?",
@@ -20,16 +30,6 @@
       "source": "Investing.com - Commodities",
       "title": "Gold: Has the RBA Just Pulled Another Gordon Brown?",
       "link": "https://www.investing.com/analysis/gold-has-the-rba-just-pulled-another-gordon-brown-200693576"
-    },
-    {
-      "source": "Investing.com - Commodities",
-      "title": "Gold Holds the Line, but the Real Test Sits Higher",
-      "link": "https://www.investing.com/analysis/gold-holds-the-line-but-the-real-test-sits-higher-200693571"
-    },
-    {
-      "source": "Investing.com - Commodities",
-      "title": "Gold Shows Strength as the US Dollar Hits a 21-Month High",
-      "link": "https://www.investing.com/analysis/gold-shows-strength-as-the-us-dollar-hits-a-21month-high-200693555"
     }
   ]
 }
