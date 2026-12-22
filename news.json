@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-21T19:40:58.412002+00:00",
+  "updated_at": "2026-12-22T01:58:36.107321+00:00",
   "news": [
+    {
+      "source": "Investing.com - Commodities",
+      "title": "Gold’s 35% Collapse Exposes the Cost of Rising Real Yields",
+      "link": "https://www.investing.com/analysis/golds-35-collapse-exposes-the-cost-of-rising-real-yields-200694036"
+    },
     {
       "source": "Investing.com - Commodities",
       "title": "Gold’s Apparent Strength May Conceal Selling Pressure Ahead of Inflation Data",
@@ -25,11 +30,6 @@
       "source": "Investing.com - Commodities",
       "title": "Gold’s Downtrend Deepens, but 2027 Could Bring a Turnaround",
       "link": "https://www.investing.com/analysis/golds-downtrend-deepens-but-2027-could-bring-a-turnaround-200693991"
-    },
-    {
-      "source": "Investing.com - Commodities",
-      "title": "Gold Outlook: Why the Hormuz Crisis Could Change Bullion’s Downtrend",
-      "link": "https://www.investing.com/analysis/2-gold-outlook-why-the-hormuz-crisis-could-change-bullions-downtrend-200693964"
     }
   ]
 }
