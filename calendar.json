@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:39:17.552048+00:00",
+  "updated_at": "2026-12-23T16:20:31.614582+00:00",
   "events": [
     {
       "title": "ADP Weekly Employment Change",
@@ -90,6 +90,14 @@
       "previous": "0.3%"
     },
     {
+      "title": "Unemployment Claims",
+      "country": "USD",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "190K",
+      "previous": "181K"
+    },
+    {
       "title": "New Home Sales",
       "country": "USD",
       "date": "2026-12-23T10:00:00-05:00",
@@ -112,14 +120,6 @@
       "impact": "Low",
       "forecast": "-100B",
       "previous": "-55B"
-    },
-    {
-      "title": "Unemployment Claims",
-      "country": "USD",
-      "date": "2026-12-24T08:30:00-05:00",
-      "impact": "Low",
-      "forecast": "190K",
-      "previous": "181K"
     },
     {
       "title": "Bank Holiday",
