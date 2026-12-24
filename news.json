@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-24T15:50:41.253589+00:00",
+  "updated_at": "2026-12-24T21:04:09.379746+00:00",
   "news": [
+    {
+      "source": "Investing.com - Commodities",
+      "title": "Gold Price Forecast: ETF Inflows and Chinese Demand Support Recovery",
+      "link": "https://www.investing.com/analysis/gold-price-forecast-etf-inflows-and-chinese-demand-support-recovery-200694236"
+    },
+    {
+      "source": "Investing.com - Commodities",
+      "title": "Gold’s Christmas Eve Breakdown Puts the Downside Risk in Focus",
+      "link": "https://www.investing.com/analysis/golds-christmas-eve-breakdown-puts-the-downside-risk-in-focus-200694226"
+    },
     {
       "source": "Investing.com - Commodities",
       "title": "Gold Outlook: Can Bullion Hold $3,620 Amid Rising Geopolitical Uncertainty?",
@@ -25,11 +35,6 @@
       "source": "Investing.com - Commodities",
       "title": "Is America Buying Time at Gold’s Expense?",
       "link": "https://www.investing.com/analysis/is-america-buying-time-at-golds-expense-200694188"
-    },
-    {
-      "source": "Investing.com - Commodities",
-      "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
-      "link": "https://www.investing.com/analysis/goldman-middle-east-oil-exports-hold-up-despite-hormuz-slowdown-200694184"
     }
   ]
 }
