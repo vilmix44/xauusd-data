@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-25T08:39:57.379398+00:00",
+  "updated_at": "2026-12-25T16:17:27.631707+00:00",
   "news": [
+    {
+      "source": "Investing.com - Commodities",
+      "title": "Gold Price Forecast: Could US-China Trade Tensions Deepen Bullion’s Downtrend?",
+      "link": "https://www.investing.com/analysis/gold-price-forecast-could-uschina-trade-tensions-deepen-bullions-downtrend-200694260"
+    },
+    {
+      "source": "Investing.com - Commodities",
+      "title": "Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening?",
+      "link": "https://www.investing.com/analysis/1-gold-price-forecast-could-bearish-doji-signal-a-gapdown-opening-200694252"
+    },
     {
       "source": "Investing.com - Commodities",
       "title": "Gold Price Forecast: ETF Inflows and Chinese Demand Support Recovery",
@@ -25,16 +35,6 @@
       "source": "Investing.com - Commodities",
       "title": "Gold Finds Its Footing: Can the Bounce Last?",
       "link": "https://www.investing.com/analysis/gold-finds-its-footing-can-the-bounce-last-200694197"
-    },
-    {
-      "source": "Investing.com - Commodities",
-      "title": "Gold Reflects Evolving War Dynamics Amid Prolonged Selling",
-      "link": "https://www.investing.com/analysis/gold-reflects-evolving-war-dynamics-amid-prolonged-selling-200694192"
-    },
-    {
-      "source": "Investing.com - Commodities",
-      "title": "Is America Buying Time at Gold’s Expense?",
-      "link": "https://www.investing.com/analysis/is-america-buying-time-at-golds-expense-200694188"
     }
   ]
 }
