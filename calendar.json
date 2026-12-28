@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:45:32.967167+00:00",
+  "updated_at": "2026-12-28T19:49:28.016211+00:00",
   "events": [
     {
       "title": "Goods Trade Balance",
@@ -16,6 +16,14 @@
       "impact": "Low",
       "forecast": "0.5%",
       "previous": "0.9%"
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2026-12-28T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "HPI m/m",
