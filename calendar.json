@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:26:53.176057+00:00",
+  "updated_at": "2027-01-02T08:16:26.469585+00:00",
   "events": [
     {
       "title": "Goods Trade Balance",
@@ -94,6 +94,14 @@
       "country": "USD",
       "date": "2027-01-01T08:00:00-05:00",
       "impact": "Holiday",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2027-01-02T09:00:00-05:00",
+      "impact": "Medium",
       "forecast": "",
       "previous": ""
     }
